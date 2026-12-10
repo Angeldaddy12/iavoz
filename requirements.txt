@@ -1,0 +1,4 @@
+tensorflow==2.22.0
+pillow==13.0.0
+SpeechRecognition[audio]==3.18.0
+numpy==2.4.6
